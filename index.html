@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To Do List App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- STATS -->
+  <div class="stats">
+    <div>
+      <p>Total Tasks</p>
+      <h2 id="total">0</h2>
+    </div>
+    <div>
+      <p>Completed</p>
+      <h2 id="completed">0</h2>
+    </div>
+    <div>
+      <p>Pending</p>
+      <h2 id="pending">0</h2>
+    </div>
+    <div>
+      <p>Progress</p>
+      <h2 id="progress">0%</h2>
+    </div>
+  </div>
+
+  <!-- PROGRESS BAR -->
+  <div class="progress-bar">
+    <div id="progressFill"></div>
+  </div>
+
+  <!-- FORM -->
+  <form id="todoForm">
+    <input type="text" id="taskInput" placeholder="Add a todo..." />
+    <input type="date" id="dateInput" />
+    <button type="submit" id="submitBtn">+</button>
+  </form>
+
+  <!-- FILTER -->
+  <div class="filter">
+    <button data-filter="all" class="active">All Tasks</button>
+    <button data-filter="pending">Pending</button>
+    <button data-filter="completed">Completed</button>
+  </div>
+
+  <!-- TABLE -->
+  <table>
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Due Date</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="todoList"></tbody>
+  </table>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

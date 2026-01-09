@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 900px;
+  padding: 30px;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.stats div {
+  background: #020617;
+  width: 22%;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stats p {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+/* PROGRESS */
+.progress-bar {
+  height: 8px;
+  background: #1e293b;
+  border-radius: 5px;
+  margin: 15px 0 25px;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: #38bdf8;
+  border-radius: 5px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #6366f1;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* FILTER */
+.filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filter button {
+  background: #1e293b;
+}
+
+.filter .active {
+  background: #38bdf8;
+  color: black;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  text-align: left;
+  padding: 12px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #1e293b;
+  vertical-align: middle;
+}
+
+tbody tr {
+  height: 55px;
+}
+
+/* STATUS */
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.pending {
+  background: #facc15;
+  color: black;
+}
+
+.completed {
+  background: #22c55e;
+  color: black;
+}
+
+/* ACTIONS */
+.actions button {
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.edit {
+  background: #eab308;
+  color: black;
+}
+
+.done {
+  background: #22c55e;
+  color: black;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+}
